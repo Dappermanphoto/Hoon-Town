@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:24:45Z",
+  "updated": "2026-12-18T05:24:51Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -64,6 +64,10 @@
     "gale": {
       "status": "needs",
       "at": "2026-12-18T05:24:45Z"
+    },
+    "gogo": {
+      "status": "needs",
+      "at": "2026-12-18T05:24:51Z"
     }
   }
 }
