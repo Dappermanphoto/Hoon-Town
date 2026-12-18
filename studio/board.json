@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:59:15Z",
+  "updated": "2026-12-18T05:59:22Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -39,9 +39,9 @@
     },
     "cruiser": {
       "status": "progress",
-      "by": "SlowCD\u0026",
+      "by": "SlowCD7",
       "name": "Cruiser",
-      "at": "2026-12-18T05:59:15Z"
+      "at": "2026-12-18T05:59:22Z"
     },
     "dirtysouth": {
       "status": "needs",
