@@ -75,7 +75,11 @@ def counts(token):
         body = {"count": 100}
         if cont:
             body["continuationToken"] = cont
-        code, r = call("POST", "https://lobby.services.api.unity.com/v1/query", body, hdr)
+        for attempt in range(5):
+            code, r = call("POST", "https://lobby.services.api.unity.com/v1/query", body, hdr)
+            if code != 429:
+                break
+            time.sleep(2 + 2 * attempt)   # the Lobby service allows only a few queries a second per player
         if code != 200:
             sys.exit("Lobby query failed: %s %s" % (code, r))
         found += r.get("results", [])
@@ -121,6 +125,8 @@ def post(state, text):
 def main():
     state = load_state()
     token = sign_in(state)
+    save_state(state)   # keep the session even if a later step fails, so the next run is the same player
+    time.sleep(1)
     seen, lobbies = counts(token)
     text = message(seen)
     print("lobbies found: %d" % lobbies)
