@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:25:05Z",
+  "updated": "2026-12-18T05:25:10Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -76,6 +76,10 @@
     "hayate": {
       "status": "needs",
       "at": "2026-12-18T05:25:05Z"
+    },
+    "heirloom": {
+      "status": "needs",
+      "at": "2026-12-18T05:25:10Z"
     }
   }
 }
