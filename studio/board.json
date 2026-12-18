@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:23:54Z",
+  "updated": "2026-12-18T05:24:00Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -28,6 +28,10 @@
     "brandon": {
       "status": "needs",
       "at": "2026-12-18T05:23:54Z"
+    },
+    "bullion": {
+      "status": "needs",
+      "at": "2026-12-18T05:24:00Z"
     }
   }
 }
