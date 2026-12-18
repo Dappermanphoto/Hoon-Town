@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:23:44Z",
+  "updated": "2026-12-18T05:23:49Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -20,6 +20,10 @@
     "bigorange": {
       "status": "needs",
       "at": "2026-12-18T05:23:44Z"
+    },
+    "boosted": {
+      "status": "needs",
+      "at": "2026-12-18T05:23:49Z"
     }
   }
 }
