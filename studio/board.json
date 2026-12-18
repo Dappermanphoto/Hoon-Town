@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-18T05:22:48Z",
+  "updated": "2026-12-18T05:22:55Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
       "at": "2026-12-18T05:22:48Z"
+    },
+    "afterburn": {
+      "status": "needs",
+      "at": "2026-12-18T05:22:55Z"
     }
   }
 }
