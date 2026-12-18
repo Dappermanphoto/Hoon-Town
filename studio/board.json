@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:25:15Z",
+  "updated": "2026-12-18T05:25:19Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -84,6 +84,10 @@
     "hoshi": {
       "status": "needs",
       "at": "2026-12-18T05:25:15Z"
+    },
+    "icy": {
+      "status": "needs",
+      "at": "2026-12-18T05:25:19Z"
     }
   }
 }
