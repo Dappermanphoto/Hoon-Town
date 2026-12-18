@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:25:31Z",
+  "updated": "2026-12-18T05:25:37Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -100,6 +100,10 @@
     "kumo": {
       "status": "needs",
       "at": "2026-12-18T05:25:31Z"
+    },
+    "lumberjack": {
+      "status": "needs",
+      "at": "2026-12-18T05:25:37Z"
     }
   }
 }
