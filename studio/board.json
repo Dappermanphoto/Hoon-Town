@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:25:23Z",
+  "updated": "2026-12-18T05:25:27Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -92,6 +92,10 @@
     "jolt": {
       "status": "needs",
       "at": "2026-12-18T05:25:23Z"
+    },
+    "kestrel": {
+      "status": "needs",
+      "at": "2026-12-18T05:25:27Z"
     }
   }
 }
