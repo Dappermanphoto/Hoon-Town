@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:24:22Z",
+  "updated": "2026-12-18T05:24:28Z",
   "cars": {
     "2nsxy": {
       "status": "needs",
@@ -48,6 +48,10 @@
     "fern": {
       "status": "needs",
       "at": "2026-12-18T05:24:22Z"
+    },
+    "fitty": {
+      "status": "needs",
+      "at": "2026-12-18T05:24:28Z"
     }
   }
 }
