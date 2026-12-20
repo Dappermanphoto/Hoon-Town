@@ -1,12 +1,18 @@
 # Hoon Town – Privacy Policy
 
-_Last updated: 19 December 2026_
+_Last updated: 20 December 2026_
 
 Hoon Town is a game made by @SlowCD7 ("we", "us"). This policy explains what the game collects, why, and the choices you have. In short: **no ads unless you choose to watch one, no selling of data**, and nothing about you is needed to play.
 
 ## What stays on your device
 
-Your saved game (cars, coins, level, garage) is stored on your device. We never see it. Uninstalling the game or using **Menu > Start over** deletes it.
+Your saved game (cars, coins, level, garage) is stored on your device. Uninstalling the game or using **Menu > Start over** deletes it from the device.
+
+## Cloud backup (optional)
+
+If you make a restore code (**Menu > Cloud backup**), a copy of your saved game is backed up to **Unity Cloud Save** (Unity Technologies) while you play, so you can get it back on a new phone or after reinstalling. The backup is linked only to your anonymous online player ID and your restore code. No name, email or phone number is used. Only you can load it, with your restore code. We don't look at backups except to help you when you ask.
+
+You can delete the backup at any time with **Menu > Cloud backup > Delete backup and online account**, or with "Delete my online data" (below).
 
 ## What is collected when you play online
 
@@ -57,7 +63,7 @@ Everything sent online is encrypted in transit (HTTPS/TLS) through Unity Gaming 
 
 ## Deleting your data
 
-- **In the game:** Menu > Help & privacy > Privacy & your data > **Delete my online data**. This deletes your online account, name, friend code, friends and shop snapshot.
+- **In the game:** Menu > Help & privacy > Privacy & your data > **Delete my online data**, or Menu > Cloud backup > **Delete backup and online account**. Either one deletes your online account, name, friend code, friends, shop snapshot and cloud backup.
 - **Your save:** Menu > Start over, or uninstall the game.
 - **By email:** write to **hoontown.support@gmail.com** with your friend code (shown on the Friends page) and we will delete your online data within 30 days.
 
