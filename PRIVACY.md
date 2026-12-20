@@ -2,7 +2,7 @@
 
 _Last updated: 19 December 2026_
 
-Hoon Town is a game made by @SlowCD7 ("we", "us"). This policy explains what the game collects, why, and the choices you have. In short: **no ads, no tracking, no selling of data**, and nothing about you is needed to play.
+Hoon Town is a game made by @SlowCD7 ("we", "us"). This policy explains what the game collects, why, and the choices you have. In short: **no ads unless you choose to watch one, no selling of data**, and nothing about you is needed to play.
 
 ## What stays on your device
 
@@ -31,9 +31,17 @@ Before joining a server for the first time, players agree to these rules:
 
 Bad language is filtered automatically, players who keep breaking the rules are removed from servers, and any player can be **blocked** or **reported** from the Players list. Reports are sent to hoontown.support@gmail.com and reviewed. We may remove players who break these rules.
 
-## Purchases
+## Rewarded ads (Android / Google Play version)
 
-In-app purchases are processed by **Google Play** (or the Apple App Store on iPhone). We never see your payment details. The game receives a confirmation of what was bought so it can give you the item.
+The Google Play version sells nothing. Instead, its shop lets you **choose** to watch a short ad for coins or a prize wheel spin. Ads only play when you tap a "Watch ad" button; they never appear on their own.
+
+These ads are served by **Unity LevelPlay** (Unity Technologies) and the ad networks it works with. To show and measure ads, they may collect your device's **advertising ID**, IP address, device model, operating system and how you interacted with the ad. They may use it to show ads that are more relevant to you and to prevent fraud. We do not receive this information.
+
+You can reset your advertising ID or opt out of personalised ads in your phone's settings (Android: **Settings > Privacy > Ads**). You can also simply never tap "Watch ad".
+
+## Purchases (iPhone version)
+
+In-app purchases on iPhone are processed by the **Apple App Store**. We never see your payment details. The game receives a confirmation of what was bought so it can give you the item.
 
 ## Crash and diagnostic data
 
@@ -55,7 +63,7 @@ Everything sent online is encrypted in transit (HTTPS/TLS) through Unity Gaming 
 
 ## Third parties
 
-- Unity Gaming Services: https://unity.com/legal/privacy-policy
+- Unity Gaming Services and Unity LevelPlay (ads): https://unity.com/legal/privacy-policy
 - Google Play: https://policies.google.com/privacy
 - Apple: https://www.apple.com/legal/privacy/
 
