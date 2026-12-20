@@ -20,6 +20,17 @@ Online features (servers, meets, friends, visiting other shops) use **Unity Gami
 
 Chat is filtered for bad language. You can **block** and **report** any player from the player list at a meet.
 
+## Community rules (online servers)
+
+Before joining a server for the first time, players agree to these rules:
+
+- Be kind. No hate, bullying, threats or harassment.
+- No sexual, violent or offensive names or messages.
+- Don't share personal details (yours or anyone's).
+- No cheating or spamming.
+
+Bad language is filtered automatically, players who keep breaking the rules are removed from servers, and any player can be **blocked** or **reported** from the Players list. Reports are sent to hoontown.support@gmail.com and reviewed. We may remove players who break these rules.
+
 ## Purchases
 
 In-app purchases are processed by **Google Play** (or the Apple App Store on iPhone). We never see your payment details. The game receives a confirmation of what was bought so it can give you the item.
