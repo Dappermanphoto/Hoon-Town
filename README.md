@@ -6,7 +6,7 @@
 
 **Google needs testers to stay in the Play test for 14 days in a row before the game can go public.** Joining is free:
 
-1. **Join the [Hoon Town testers group](https://groups.google.com/g/hoontown-testers)** with the Google account you use on your phone. Do this first, or the next link won't work.
+1. **Join the [Hoon Town testers group](https://groups.google.com/g/hoontown-testers/about):** sign in with the Google account you use on your phone, then tap **Join group**. Do this first, or the next link won't work.
 2. Open the **[Google Play test page](https://play.google.com/apps/testing/com.slowcd7.hoontown)** with the **same Google account** and tap **Become a tester**.
 3. Install Hoon Town from the Google Play link on that page.
 4. **Stay in the test for at least 14 days.** Please don't leave it early.
@@ -47,7 +47,7 @@ Hoon Town on PC is on **itch.io**: **[carcraftgames.itch.io/hoon-town](https://c
 
 ## 🤖 Android install
 
-**Please join the Google Play test if you can: [join the testers group](https://groups.google.com/g/hoontown-testers) first, then [become a tester](https://play.google.com/apps/testing/com.slowcd7.hoontown).** It helps the game go public, and downloads from this page don't count toward it. If you can't join, you can install the game straight from this page instead. It takes about 2 minutes.
+**Please join the Google Play test if you can: [join the testers group](https://groups.google.com/g/hoontown-testers/about) first, then [become a tester](https://play.google.com/apps/testing/com.slowcd7.hoontown).** It helps the game go public, and downloads from this page don't count toward it. If you can't join, you can install the game straight from this page instead. It takes about 2 minutes.
 
 **You need:** an Android phone or tablet (Android 8 or newer).
 
