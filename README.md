@@ -2,6 +2,20 @@
 
 **Run your own little car shop.** Hoon Town is a cozy, cartoon car‑shop game for **PC, Android and iPhone**, inspired by the old *Car Town*. Your uncle Ray left you his corner garage, and now it's on you to make it work. Serve customers, send your cars out on runs, fit parts, buy new rides, race them at the dragway, and hang out with other players online.
 
+## 🚨 Android players: help get Hoon Town onto Google Play
+
+**Google needs testers to stay in the Play test for 14 days in a row before the game can go public.** Joining is free:
+
+1. Open the **[Google Play test page](PLAY_TEST_LINK_HERE)** and sign in with the Google account you use on your phone.
+2. Tap **Become a tester**, then install Hoon Town from the Google Play link on that page.
+3. **Stay in the test for at least 14 days.** Please don't leave it early.
+
+**Already have the GitHub version?** Downloads from GitHub don't count, so you still need to join. You may have to uninstall the GitHub version first, which deletes its save. Before you do, update to [v0.42.6](https://github.com/Dappermanphoto/Hoon-Town/releases/tag/v0.42.6) and make a code in **☰ Menu → Cloud backup**. We can't promise that code will work in the Google Play version.
+
+Can't get in? Ask on the [Discord](https://discord.gg/nvD4s6qVYf).
+
+---
+
 > ⚠️ **This is an early beta (v0.41.7b on PC, Android and iPhone).** The game is in heavy development. Things will break, change, and may get reset, including your save. If you find a bug, please [report it here](https://github.com/Dappermanphoto/Hoon-Town/issues). Thank you for testing! 🙏
 
 **🖥️ Play on PC:** [**Download Hoon Town on itch.io**](https://carcraftgames.itch.io/hoon-town) (free, name your own price) · **📱 Phones:** [**Releases**](../../releases/latest) · **💬 Community:** [**Join the Discord**](https://discord.gg/nvD4s6qVYf)
@@ -32,7 +46,7 @@ Hoon Town on PC is on **itch.io**: **[carcraftgames.itch.io/hoon-town](https://c
 
 ## 🤖 Android install
 
-Hoon Town isn't on the Play Store yet, so you install it straight from this page. It takes about 2 minutes.
+**Please [join the Google Play test](PLAY_TEST_LINK_HERE) if you can.** It helps the game go public, and downloads from this page don't count toward it. If you can't join, you can install the game straight from this page instead. It takes about 2 minutes.
 
 **You need:** an Android phone or tablet (Android 8 or newer).
 
