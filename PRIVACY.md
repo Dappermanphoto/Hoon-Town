@@ -1,6 +1,6 @@
 # Hoon Town – Privacy Policy
 
-_Last updated: 20 December 2026_
+_Last updated: 29 December 2026_
 
 Hoon Town is a game made by @SlowCD7 ("we", "us"). This policy explains what the game collects, why, and the choices you have. In short: **no ads unless you choose to watch one, no selling of data**, and nothing about you is needed to play.
 
@@ -10,9 +10,22 @@ Your saved game (cars, coins, level, garage) is stored on your device. Uninstall
 
 ## Cloud backup (optional)
 
-If you make a restore code (**Menu > Cloud backup**), a copy of your saved game is backed up to **Unity Cloud Save** (Unity Technologies) while you play, so you can get it back on a new phone or after reinstalling. The backup is linked only to your anonymous online player ID and your restore code. No name, email or phone number is used. Only you can load it, with your restore code. We don't look at backups except to help you when you ask.
+If you make a restore code (**Menu > Cloud backup**), a copy of your saved game is backed up to **Unity Cloud Save** (Unity Technologies) while you play, so you can get it back on a new phone or after reinstalling. The backup is linked only to your anonymous online player ID and your restore code, or your Google Play Games profile if you use it (see below). No email or phone number is used. Only you can load it, with your restore code or by signing in to Google Play Games. We don't look at backups except to help you when you ask.
 
 You can delete the backup at any time with **Menu > Cloud backup > Delete backup and online account**, or with "Delete my online data" (below).
+
+## Google Play Games (Android, optional)
+
+The Google Play version can sign in with **Google Play Games**, using the Google account already on your phone. It is used for two things:
+
+- **Achievements.** Your trophies and your progress towards them are sent to Google Play Games, which shows them on your profile there.
+- **Finding your garage again.** Your Google Play Games player ID is linked to your online player ID, and your saved game is backed up to Unity Cloud Save, so a new phone can load it without a restore code. Unity's sign-in service handles this link.
+
+We never see your Google password, and the game does not ask for your email address, contacts or anything else in your Google account. The game works the same if you don't sign in. "Delete my online data" (below) removes the link and the backup, and the game does not link again unless you ask it to. Achievements already on your Google Play Games profile are kept by Google, and you can manage them in the Google Play Games app.
+
+## Game Center (iPhone and iPad, optional)
+
+If you are signed in to Apple's **Game Center**, your trophies and your progress towards them are sent to it as achievements. That is all it is used for: it is not linked to your online account or your saved game. The game works the same without it. You can manage or turn off Game Center in your device's **Settings > Game Center**.
 
 ## What is collected when you play online
 
@@ -70,8 +83,8 @@ Everything sent online is encrypted in transit (HTTPS/TLS) through Unity Gaming 
 ## Third parties
 
 - Unity Gaming Services and Unity LevelPlay (ads): https://unity.com/legal/privacy-policy
-- Google Play: https://policies.google.com/privacy
-- Apple: https://www.apple.com/legal/privacy/
+- Google Play and Google Play Games: https://policies.google.com/privacy
+- Apple (App Store and Game Center): https://www.apple.com/legal/privacy/
 
 ## Changes
 
